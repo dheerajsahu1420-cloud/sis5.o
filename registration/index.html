@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team Registration | SISTec Innovation Hackathon 5.0</title>
+  <meta name="description" content="Register your team for SISTec Innovation Hackathon 5.0.">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <script src="../assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">SIH 5.0</span>
+        <span class="brand-sub">SISTec Innovation Hackathon</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about/index.html">About</a></li>
+        <li><a href="../domains/index.html">Domains</a></li>
+        <li><a href="../problem-statements/index.html">Problem Statements</a></li>
+        <li><a href="../how-it-works/index.html">How It Works</a></li>
+        <li><a href="../showcase/index.html">Showcase</a></li>
+        <li><a href="../contact/index.html">Contact</a></li>
+      </ul>
+      <a class="btn btn-accent" href="../registration/index.html" aria-current="page">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-header">
+      <p class="eyebrow">Registration</p>
+      <h1>Team Registration</h1>
+      <p class="lead">Register your team for SIH 5.0 and get ready to innovate, collaborate and solve real-world challenges.</p>
+    </section>
+
+    <section aria-label="Registration form">
+      <form class="card form" id="registration-form" data-demo-form>
+        <fieldset>
+          <legend>Team Details</legend>
+          <div class="form-grid">
+          <div class="field">
+            <label for="teamName">Team Name</label>
+            <input type="text" id="teamName" name="teamName" placeholder="Enter your team name" required>
+          </div>
+          <div class="field">
+            <label for="collegeName">College Name</label>
+            <input type="text" id="collegeName" name="collegeName" placeholder="Enter your college name" required>
+          </div>
+          <div class="field">
+            <label for="domain">Select Domain</label>
+            <select id="domain" name="domain" required>
+              <option value="">Select Domain</option>
+              <option>Artificial Intelligence</option>
+              <option>Healthcare</option>
+              <option>Agriculture</option>
+              <option>Smart Education</option>
+              <option>Cybersecurity</option>
+              <option>Environment</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="problemStatement">Problem Statement</label>
+            <select id="problemStatement" name="problemStatement" required>
+              <option value="">Select Problem Statement</option>
+              <option>Digital Healthcare Access</option>
+              <option>Smart Farming Solutions</option>
+              <option>Digital Learning Platform</option>
+              <option>Waste Management System</option>
+              <option>Other</option>
+            </select>
+          </div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Team Leader Details</legend>
+          <div class="form-grid">
+          <div class="field">
+            <label for="leaderName">Team Leader Name</label>
+            <input type="text" id="leaderName" name="leaderName" placeholder="Enter full name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="leaderEmail">Team Leader Gmail</label>
+            <input type="email" id="leaderEmail" name="leaderEmail" placeholder="example@gmail.com" required>
+          </div>
+          <div class="field">
+            <label for="leaderMobile">Team Leader Mobile Number</label>
+            <input type="tel" id="leaderMobile" name="leaderMobile" placeholder="Enter 10 digit mobile number" pattern="[0-9]{10}" inputmode="numeric" required>
+          </div>
+          <div class="field">
+            <label for="leaderBranch">Branch</label>
+            <input type="text" id="leaderBranch" name="leaderBranch" placeholder="Example: CSE" required>
+          </div>
+          <div class="field">
+            <label for="leaderYear">Current Year</label>
+            <select id="leaderYear" name="leaderYear" required>
+              <option value="">Select Year</option>
+              <option>1st Year</option>
+              <option>2nd Year</option>
+              <option>3rd Year</option>
+              <option>4th Year</option>
+            </select>
+          </div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Team Member 2</legend>
+          <div class="form-grid">
+          <div class="field">
+            <label for="member2Name">Full Name</label>
+            <input type="text" id="member2Name" name="member2Name" placeholder="Enter full name" required>
+          </div>
+          <div class="field">
+            <label for="member2Email">Gmail ID</label>
+            <input type="email" id="member2Email" name="member2Email" placeholder="example@gmail.com" required>
+          </div>
+          <div class="field">
+            <label for="member2Mobile">Mobile Number</label>
+            <input type="tel" id="member2Mobile" name="member2Mobile" placeholder="Enter 10 digit mobile number" pattern="[0-9]{10}" inputmode="numeric" required>
+          </div>
+          <div class="field">
+            <label for="member2Branch">Branch</label>
+            <input type="text" id="member2Branch" name="member2Branch" placeholder="Example: CSE" required>
+          </div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Team Member 3</legend>
+          <div class="form-grid">
+          <div class="field">
+            <label for="member3Name">Full Name</label>
+            <input type="text" id="member3Name" name="member3Name" placeholder="Enter full name" required>
+          </div>
+          <div class="field">
+            <label for="member3Email">Gmail ID</label>
+            <input type="email" id="member3Email" name="member3Email" placeholder="example@gmail.com" required>
+          </div>
+          <div class="field">
+            <label for="member3Mobile">Mobile Number</label>
+            <input type="tel" id="member3Mobile" name="member3Mobile" placeholder="Enter 10 digit mobile number" pattern="[0-9]{10}" inputmode="numeric" required>
+          </div>
+          <div class="field">
+            <label for="member3Branch">Branch</label>
+            <input type="text" id="member3Branch" name="member3Branch" placeholder="Example: CSE" required>
+          </div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Project Information</legend>
+          <div class="form-grid">
+            <div class="field field-wide">
+              <label for="projectIdea">Brief Description of Your Idea</label>
+              <textarea id="projectIdea" name="projectIdea" rows="5" placeholder="Describe your project idea..." required></textarea>
+            </div>
+            <div class="field field-wide">
+              <label for="technologies">Technologies You Plan to Use</label>
+              <input type="text" id="technologies" name="technologies" placeholder="Example: HTML, CSS, JavaScript, Python">
+            </div>
+          </div>
+        </fieldset>
+        <p class="check">
+          <input type="checkbox" id="terms" name="terms" required>
+          <label for="terms">I confirm that the information provided is correct.</label>
+        </p>
+        <p><button class="btn btn-primary" type="submit">Submit Registration</button></p>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <section aria-labelledby="f-about">
+        <h2 id="f-about">SIH 5.0</h2>
+        <p>Innovate. Build. Solve.</p>
+        <p>SISTec Innovation Hackathon 5.0, hosted at SISTec-R, Bhopal.</p>
+      </section>
+      <nav aria-labelledby="f-links">
+        <h2 id="f-links">Important Links</h2>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about/index.html">About</a></li>
+          <li><a href="../domains/index.html">Domains</a></li>
+          <li><a href="../problem-statements/index.html">Problem Statements</a></li>
+          <li><a href="../how-it-works/index.html">How It Works</a></li>
+          <li><a href="../showcase/index.html">Showcase</a></li>
+          <li><a href="../registration/index.html">Registration</a></li>
+          <li><a href="https://www.sistecrsih.in/">SIH 4.0 portal (previous edition)</a></li>
+        </ul>
+      </nav>
+      <section aria-labelledby="f-contact">
+        <h2 id="f-contact">Contact</h2>
+        <address>
+          <p>SISTec-R, Bhopal, Madhya Pradesh</p>
+          <p><a href="mailto:sih5.0@example.com">sih5.0@example.com</a></p>
+          <p><a href="tel:+919876543210">+91 9876543210</a></p>
+        </address>
+      </section>
+    </div>
+    <p class="copyright">&copy; 2026 SIH 5.0 | All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
